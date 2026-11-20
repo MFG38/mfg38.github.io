@@ -146,7 +146,7 @@ table.indexedList
 	background-color: #15192d;
 }
 
-th.colYear, th.colFiles
+th.colYear, th.colFiles, th.colMIDILength, th.colMaps
 {
 	width: 8%;
 }
@@ -174,11 +174,6 @@ th.colMIDIName
 th.colMIDIDesc
 {
 	width: 42%;
-}
-
-th.colMIDILength, th.colMaps
-{
-	width: 8%;
 }
 
 table.wadInfo, table.gameInfo
